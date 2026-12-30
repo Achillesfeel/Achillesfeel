@@ -1,34 +1,34 @@
 ![Cameron Thompson, fire safety assessor and software developer in New South Wales, Australia. Datasets Frontier.](assets/frontier-profile.svg)
 
-I’m Cameron, the person behind [**Datasets Frontier**](https://www.datasetsfrontier.com). I’ve spent ten years in the fire industry. On an inspection, I need to be able to point to the photo, report or schedule behind a decision. I want the same thing from the software I build.
+I’m a fire safety assessor in NSW and I run [**Datasets Frontier**](https://www.datasetsfrontier.com). I’ve spent ten years in the fire industry. Most of my software starts with something I’d like to make easier on my own jobs.
 
 [Fire safety tools](https://www.datasetsfrontier.com/how-it-works) · [Open-source software](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows) · [Research data](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/blob/main/benchmarks/results.json) · [Get in touch](mailto:enquiries@datasetsfrontier.com)
 
-## From site evidence to a draft AFSS
+## Annual Fire Safety Statements
 
-I build tools for NSW assessors and fire protection firms. They bring site photos, tester reports and fire safety schedules together in a draft Annual Fire Safety Statement (AFSS) job pack. Each measure links back to its evidence so a qualified practitioner can review it and make the final assessment.
+Back from site, I need to match the photos and the tester’s reports to the measures on the building’s fire safety schedule. I built a tool that lets me go straight from each measure to the records behind it.
 
-I use my own inspections to test the workflow first. The product pages carry dated status labels so you can see what’s ready to try.
+I test it on my own inspections first. It prepares a draft Annual Fire Safety Statement (AFSS) job pack for assessors and fire protection firms. A qualified practitioner checks the evidence and makes the final assessment.
 
-[How it works](https://www.datasetsfrontier.com/how-it-works) · [Product status](https://www.datasetsfrontier.com/products) · [Discuss a pilot job](https://www.datasetsfrontier.com/pilot) · [Pricing](https://www.datasetsfrontier.com/pricing)
+[How it works](https://www.datasetsfrontier.com/how-it-works) · [Product status](https://www.datasetsfrontier.com/products) · [Try it on a job](https://www.datasetsfrontier.com/pilot) · [Pricing](https://www.datasetsfrontier.com/pricing)
 
-## My first combined open-source release
+## Open-source software
 
 ### [Agent Workflows · Prefetch + Bare Agents](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows)
 
-I started with a laptop and a question. **When ten AI workers investigate the same project, why should all ten start by finding the same files?**
+I wrote these two Claude Code plugins after watching several agents on my laptop search for the same files.
 
-- [**Prefetch**](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/tree/main/plugins/prefetch) finds the relevant code, callers and tests. A local index can stay ready between questions.
-- [**Bare Agents**](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/tree/main/plugins/bare-agents) gives workers a focused job and checks their proposals against the behaviour you asked for.
+- [**Prefetch**](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/tree/main/plugins/prefetch) collects the relevant code and tests, with file names and line numbers. I can keep the index open for the next question.
+- [**Bare Agents**](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/tree/main/plugins/bare-agents) lets me give several reviewers the same code, compare their answers and run a test against a proposed fix.
 
-They’re independent Claude Code plugins with Python tools, tests and a shared MIT-licensed repository.
+You can use either plugin on its own. Both are available under the MIT licence.
 
-**One result worth investigating.** Across three tasks on a 100 MB code sample, readers using a prebuilt index took 52.7 seconds less in total than readers who built their own. Building the shared index took 382 seconds, and both blind reviewers gave the warm answers lower marks. I’m publishing the timings, grades and failures together because I want to find out where the evidence gets lost.
+Across three tasks on 100 MB of code, the readers using a prebuilt index took 52.7 seconds less in total. Building that index took 382 seconds. Both blind reviewers gave higher scores overall to readers who built their own indexes.
 
-[Try the offline demo](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows#try-it-without-a-model) · [Read the measurements](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/blob/main/docs/evidence.md) · [Explore the AI tool catalogue](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/blob/main/catalog.json)
+[Try the offline demo](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows#try-it-without-a-model) · [Read the measurements](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/blob/main/docs/evidence.md) · [Tool catalogue](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/blob/main/catalog.json)
 
-## Help me test it
+## Contributing
 
-Can you build a small example where two pieces of code look right, but only one runs? That’s the [first experiment I’m looking for help with](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/blob/main/docs/roadmap.md). You can contribute a test without paying for model calls.
+If you’ve seen a coding agent cite a function that never runs in your example, I’d like to turn that into a [regression test](https://github.com/Achillesfeel/Datasets-Frontier-Agent-Workflows/blob/main/docs/roadmap.md). A short example with made-up data is ideal.
 
-For fire safety work or a product enquiry, reach me at [enquiries@datasetsfrontier.com](mailto:enquiries@datasetsfrontier.com).
+For AFSS work, email [enquiries@datasetsfrontier.com](mailto:enquiries@datasetsfrontier.com).
